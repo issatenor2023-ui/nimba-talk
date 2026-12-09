@@ -1,0 +1,19 @@
+{
+  "name": "Nimba Talk",
+  "short_name": "Nimba Talk",
+  "description": "Réseau social gratuit : fil, messages, appels audio et vidéo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050b10",
+  "theme_color": "#050b10",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
